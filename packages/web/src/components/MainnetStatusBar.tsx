@@ -35,7 +35,7 @@ export const MainnetStatusBar: React.FC<MainnetStatusBarProps> = ({
     <section className="card status-card">
       <div className="card-header">
         <div className="card-title">
-          <span className="dot dot-orange" /> Mainnet Readiness &amp; USDTBitcoin Status
+          <span className="dot dot-orange" /> Mainnet Readiness &amp; Utexo USDT Status
           <span className="public-tag">PUBLIC · FREE (0 sats)</span>
         </div>
         <button className="btn btn-ghost btn-sm" onClick={onRefresh} disabled={refreshing}>
@@ -72,7 +72,7 @@ export const MainnetStatusBar: React.FC<MainnetStatusBarProps> = ({
 
           <div className="status-grid">
             <div className="status-item wide">
-              <div className="label">Pinned Asset ID (USDTBitcoin · Official Contract)</div>
+              <div className="label">Pinned USDT Asset ID (Utexo USDTBitcoin · Official Contract)</div>
               <div className="value mono wrap">
                 {status.pinnedAsset.assetId}
                 <button className="btn btn-ghost btn-xs" onClick={copyAssetId}>

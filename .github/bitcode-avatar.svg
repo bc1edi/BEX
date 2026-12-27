@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="24" fill="#11161f" stroke="#f7931a" stroke-width="4"/>
+  <text x="60" y="68" font-family="monospace, sans-serif" font-size="38" font-weight="bold" fill="#f7931a" text-anchor="middle">₿</text>
+  <text x="60" y="96" font-family="monospace, sans-serif" font-size="13" font-weight="bold" fill="#e8edf5" text-anchor="middle">bitcode</text>
+</svg>

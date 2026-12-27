@@ -271,7 +271,7 @@ export const App: React.FC = () => {
         <MySwapsTable swaps={swaps} refreshTrigger={swapsRefresh} />
 
         <footer className="footer">
-          <span>BEX DEX · Non-custodial RGB atomic swaps + MM RFQ · Only pinned USDTBitcoin accepted</span>
+          <span>BEX — Bitcoin / USDT DEX · Utexo USDT on Bitcoin (RGB) · Non-custodial atomic swaps + MM RFQ</span>
           <span className="mono small">Asset ID: rgb:k5Xrr3uw-jJ38RVZ-dDWbmiW-4qBqh9i-uUR4V7X-R_yHB58</span>
         </footer>
       </main>

@@ -23,10 +23,10 @@ export function createAssetsRouter(assetRegistry: AssetRegistry): Router {
         schema: meta.schema,
         pinned: true,
       },
-      pair: 'BTC/USDTBitcoin',
+      pair: 'BTC/USDT',
       supportedTickers: ['BTC', meta.ticker],
       warning:
-        'Only the pinned USDTBitcoin RGB contract ID is accepted. Any other RGB asset ID or fake ticker is rejected.',
+        'USDT on BEX is Utexo USDT on Bitcoin (RGB): only the pinned Utexo USDTBitcoin RGB contract ID is accepted. Any other RGB asset ID or fake ticker is rejected.',
     });
   });
   return router;

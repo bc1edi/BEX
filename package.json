@@ -1,7 +1,7 @@
 {
   "name": "bex",
   "version": "1.0.0",
-  "description": "BEX DEX for BTC/USDTBitcoin (RGB) non-custodial swaps and RFQ.",
+  "description": "BEX \u2014 Bitcoin / USDT non-custodial DEX (USDT issued by Utexo on Bitcoin via RGB).",
   "private": true,
   "workspaces": [
     "packages/*"
@@ -33,5 +33,15 @@
     "typescript": "^5.8.3",
     "vite": "^6.3.5",
     "vitest": "^3.2.4"
-  }
+  },
+  "author": {
+    "name": "Edi (bc1edi)",
+    "url": "https://github.com/bc1edi"
+  },
+  "contributors": [
+    {
+      "name": "bitcode (coding agent)",
+      "url": "https://github.com/bc1edi/BEX#contributors"
+    }
+  ]
 }

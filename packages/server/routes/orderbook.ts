@@ -26,7 +26,7 @@ export function createOrderBookRouter(deps: {
     const depth = Math.min(100, Math.max(1, Number(depthRaw ?? 20) || 20));
     const snap = deps.orderBook.getSnapshot();
     res.json({
-      pair: 'BTC/USDTBitcoin',
+      pair: 'BTC/USDT',
       ...snap,
       bids: snap.bids.slice(0, depth),
       asks: snap.asks.slice(0, depth),

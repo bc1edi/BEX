@@ -1,12 +1,17 @@
-# BEX — Bitcoin / USDTBitcoin Non-Custodial DEX
+# BEX — Bitcoin / USDT DEX
 
+<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
+[![All Contributors](https://img.shields.io/badge/all_contributors-2-orange.svg?style=flat-square)](#contributors-)
+<!-- ALL-CONTRIBUTORS-BADGE:END -->
 [![Repository](https://img.shields.io/badge/GitHub-bc1edi%2FBEX-f7931a?logo=github)](https://github.com/bc1edi/BEX)
 ![Tests](https://img.shields.io/badge/tests-35%2F35%20passed-16c784)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-blue)
 
 **Repository:** <https://github.com/bc1edi/BEX>
 
-BEX è un DEX **non-custodial** sulla coppia **BTC / USDTBitcoin (RGB)** progettato per partire oggi con i nodi **mainnet locali in sola lettura** e adapter `mock`, commutabile su `rln-testnet` per provare gli atomic swap reali e pronto per l'apertura del minting pubblico e del supporto Lightning di **USDTBitcoin su Mainnet** (prevista Q1 2027).
+BEX è un **Bitcoin / USDT DEX non-custodial**: la coppia di trading è **BTC / USDT**, dove **USDT sono gli asset Tether USDT su Bitcoin emessi tramite il mint di [Utexo](https://utexo.com)** su protocollo **RGB** (non USDT ERC-20 o di altre chain).
+
+Sul registro RGB il contratto ufficiale Utexo ha ticker/nome `USDTBitcoin` (schema `BFA`, 6 decimali, collateralizzato 1:1 con `USDT0` su Arbitrum One). BEX parte oggi con i nodi **mainnet locali in sola lettura** e adapter `mock`, è commutabile su `rln-testnet` per provare gli atomic swap reali ed è pronto per l'apertura del minting pubblico e del supporto Lightning di **USDT Utexo su Mainnet** (prevista Q1 2027).
 
 ## Modello DEX (Dual-mode)
 
@@ -15,7 +20,7 @@ BEX è un DEX **non-custodial** sulla coppia **BTC / USDTBitcoin (RGB)** progett
 
 ## Asset pinnato (Anti-Scam)
 
-Il ticker `"USDTBitcoin"` può essere replicato da chiunque su RGB. BEX **pinna** nel codice (`AssetRegistry`) e in `config/assets.json` esclusivamente il contract ID ufficiale:
+Chiunque può emettere su RGB un token con ticker/nome `"USDTBitcoin"` o `"USDT"`. Per questo BEX **pinna** nel codice (`AssetRegistry`) e in `config/assets.json` esclusivamente il contract ID ufficiale emesso da **Utexo**:
 
 ```
 rgb:k5Xrr3uw-jJ38RVZ-dDWbmiW-4qBqh9i-uUR4V7X-R_yHB58
@@ -23,7 +28,9 @@ rgb:k5Xrr3uw-jJ38RVZ-dDWbmiW-4qBqh9i-uUR4V7X-R_yHB58
 
 | Proprietà | Valore |
 | --- | --- |
-| Ticker ufficiale | `USDTBitcoin` |
+| Asset mostrato nel DEX | **USDT** (coppia `BTC/USDT`) |
+| Emittente / Bridge | **Utexo** — mint USDT su Bitcoin (RGB), 1:1 con `USDT0` su Arbitrum One |
+| Ticker del contratto RGB | `USDTBitcoin` |
 | Schema RGB | `BFA` (Bridged Fungible Asset) |
 | Decimali USDT | **6** (`1 USDT = 1_000_000` unità base) |
 | Decimali BTC | **8** (`1 BTC = 100_000_000 sats`; **msat** all'interno dei `swapstring` RLN) |
@@ -164,3 +171,27 @@ Copertura dei test automatici:
 - In modalità non-custodial (`swapstring`), BEX **non detiene mai** i fondi degli utenti né richiede chiavi private.
 - In modalità Market Maker / RFQ, applica limiti per ordine (`MAX_ORDER_BTC_SATS`) e banda massima di slippage (`MAX_SLIPPAGE_BPS`) rispetto al prezzo spot di riferimento.
 - Nessun file `.env`, cookie RPC, macaroon o database `.sqlite` viene tracciato da Git (vedi `.gitignore`).
+
+## Contributors
+
+Grazie alle persone e agli agenti che costruiscono BEX ([emoji key](https://allcontributors.org/docs/en/emoji-key), standard [All Contributors](https://allcontributors.org)):
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/bc1edi"><img src="https://github.com/bc1edi.png?size=100" width="60px;" alt="Edi"/><br /><sub><b>Edi (bc1edi)</b></sub></a><br /><span title="Project Owner">👑</span> <span title="Code">💻</span> <span title="Design">🎨</span></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/bc1edi/BEX#contributors"><img src="https://raw.githubusercontent.com/bc1edi/BEX/main/.github/bitcode-avatar.svg" width="60px;" alt="bitcode coding agent"/><br /><sub><b>bitcode</b></sub><br /><sub>(coding agent)</sub></a><br /><span title="Code">💻</span> <span title="Tests">⚠️</span> <span title="Docs">📖</span> <span title="Maintenance">🚧</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+- **Edi (`bc1edi`)** — Project owner, architettura e specifiche di prodotto.
+- **bitcode (coding agent)** — Il coding agent AI (non un account GitHub) che ha realizzato l'implementazione del monorepo (Fasi 1–4), `btc-clients`, core DEX, backend L402/SQLite/WS, Web UI, suite di test e documentazione.

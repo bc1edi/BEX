@@ -35,7 +35,7 @@ export const Header: React.FC<HeaderProps> = ({
         <div className="brand-mark">₿</div>
         <div>
           <div className="brand-title">BEX</div>
-          <div className="brand-subtitle">BTC / USDTBitcoin · Non-Custodial RGB DEX</div>
+          <div className="brand-subtitle">Bitcoin / USDT · Utexo RGB DEX</div>
         </div>
       </div>
 

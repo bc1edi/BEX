@@ -59,7 +59,7 @@ export const OrderbookPanel: React.FC<OrderbookPanelProps> = ({ book, assets, on
     <section className="card">
       <div className="card-header">
         <div className="card-title">
-          Orderbook <span className="pair-sub">{book ? `BTC / USDTBitcoin` : 'Locked (L402)'}</span>
+          Orderbook <span className="pair-sub">{book ? `BTC / USDT` : 'Locked (L402)'}</span>
         </div>
         <div className="filter-tabs">
           {(['all', 'buy', 'sell'] as const).map((f) => (
@@ -154,7 +154,7 @@ export const OrderbookPanel: React.FC<OrderbookPanelProps> = ({ book, assets, on
             {busy ? 'Submitting…' : 'Post Order (25 sats)'}
           </button>
         </div>
-        {assets && <div className="muted tiny">Pair uses pinned USDTBitcoin contract: {assets.quoteAsset.assetId.slice(0, 20)}…</div>}
+        {assets && <div className="muted tiny">USDT = Utexo USDT on Bitcoin (RGB), pinned contract: {assets.quoteAsset.assetId.slice(0, 20)}…</div>}
         {msg && <div className={`alert ${msg.kind === 'ok' ? 'alert-ok' : 'alert-error'} small`}>{msg.text}</div>}
       </form>
     </section>
