@@ -1,0 +1,22 @@
+{
+  "mainnet": {
+    "network": "mainnet",
+    "ticker": "USDTBitcoin",
+    "name": "USDTBitcoin",
+    "assetId": "rgb:k5Xrr3uw-jJ38RVZ-dDWbmiW-4qBqh9i-uUR4V7X-R_yHB58",
+    "schema": "BFA",
+    "precision": 6,
+    "btcTicker": "BTC",
+    "btcPrecision": 8
+  },
+  "testnet": {
+    "network": "testnet",
+    "ticker": "USDT",
+    "name": "Tether USD (RGB Testnet)",
+    "assetId": "",
+    "schema": "Nia",
+    "precision": 6,
+    "btcTicker": "BTC",
+    "btcPrecision": 8
+  }
+}

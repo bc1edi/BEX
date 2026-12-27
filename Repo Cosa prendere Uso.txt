@@ -1,0 +1,7 @@
+Repo	Cosa prendere	Uso su Bitcoin
+SmartBFT	Libreria Go di consenso BFT; firme e rete sono interfacce da implementare	La più interessante: coordinare una federazione (sidechain, mint multi-operatore) con chiavi tue
+fabric-samples	token-utxo, token-sdk (UTXO con zero knowledge), off_chain_data	Solo pattern da studiare: girano su Fabric
+fabric-lib-go	Health check, logging, metriche	Servizi Go attorno a un nodo; la parte crypto non serve per firmare transazioni
+fabric-amcl	Primitive crittografiche, curva FP256BN	Solo sperimentazione
+
+Queste quattro sono Apache 2.0: puoi usarle anche in prodotti commerciali, mantenendo licenza e note di copyright.

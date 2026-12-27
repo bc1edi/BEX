@@ -1,0 +1,37 @@
+{
+  "name": "bex",
+  "version": "1.0.0",
+  "description": "BEX DEX for BTC/USDTBitcoin (RGB) non-custodial swaps and RFQ.",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.base.json",
+    "test": "vitest run",
+    "build": "tsc -p packages/btc-clients/tsconfig.json && tsc -p packages/core/tsconfig.json && tsc -p packages/server/tsconfig.json && npm run build --workspace=web",
+    "dev:server": "tsx packages/server/index.ts",
+    "start": "node packages/server/dist/index.js",
+    "dev:web": "vite --config vite.config.ts"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "ws": "^8.18.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.15.0",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@types/ws": "^8.18.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.2.4"
+  }
+}

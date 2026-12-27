@@ -1,0 +1,9 @@
+node_modules/
+dist/
+packages/*/dist/
+packages/web/dist/
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.env
