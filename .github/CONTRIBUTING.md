@@ -4,7 +4,7 @@
 - **Edi ([`bc1edi`](https://github.com/bc1edi))** — Project owner, architettura di prodotto, decisioni di design e sicurezza.
 
 ## Agenti di sviluppo
-- **`bitcode` (coding agent)** — Agente di coding AI che opera localmente sulla macchina del maintainer (non è un account GitHub e non possiede token GitHub propri).
+- **`bitcode` (coding agent)** ([repo: `bc1edi/bitcode`](https://github.com/bc1edi/bitcode)) — Agente di coding AI che opera localmente sulla macchina del maintainer (non è un account GitHub e non possiede token GitHub propri).
   - Contributi: architettura monorepo, implementazione Fasi 1–4 (`btc-clients`, `core`, `server` con paywall L402 + SQLite + WebSocket, Web UI React/Vite), test automatici (`vitest`) e documentazione (`README.md`).
   - I commit realizzati da questo agente riportano autore/co-autore testuale `bitcode (coding agent)` con indirizzo non associato ad account esterni, così l'attribuzione resta chiara nella history Git senza collegarsi a profili di terze parti.
 

@@ -1,5 +1,7 @@
 {
-  "files": ["README.md"],
+  "files": [
+    "README.md"
+  ],
   "imageSize": 60,
   "commit": false,
   "contributors": [
@@ -8,14 +10,24 @@
       "name": "Edi",
       "avatar_url": "https://github.com/bc1edi.png",
       "profile": "https://github.com/bc1edi",
-      "contributions": ["code", "projectOwner", "design", "ideas"]
+      "contributions": [
+        "code",
+        "projectOwner",
+        "design",
+        "ideas"
+      ]
     },
     {
       "login": "bitcode-coding-agent",
       "name": "bitcode (coding agent)",
-      "avatar_url": "https://raw.githubusercontent.com/bc1edi/BEX/main/.github/bitcode-avatar.svg",
-      "profile": "https://github.com/bc1edi/BEX#contributors",
-      "contributions": ["code", "test", "doc", "maintenance"]
+      "avatar_url": "https://raw.githubusercontent.com/bc1edi/BEX/main/.github/bitcode-mark.svg",
+      "profile": "https://github.com/bc1edi/bitcode",
+      "contributions": [
+        "code",
+        "test",
+        "doc",
+        "maintenance"
+      ]
     }
   ],
   "contributorsPerLine": 7

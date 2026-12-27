@@ -9,6 +9,12 @@
 
 **Repository:** <https://github.com/bc1edi/BEX>
 
+<p>
+  <strong>Coding agent contributor:</strong>
+  <a href="https://github.com/bc1edi/bitcode"><img src="https://raw.githubusercontent.com/bc1edi/BEX/main/.github/bitcode-mark.svg" alt="bitcode logo" width="22" height="28" align="absmiddle" /></a>
+  <a href="https://github.com/bc1edi/bitcode"><strong>https://github.com/bc1edi/bitcode</strong></a>
+</p>
+
 BEX è un **Bitcoin / USDT DEX non-custodial**: la coppia di trading è **BTC / USDT**, dove **USDT sono gli asset Tether USDT su Bitcoin emessi tramite il mint di [Utexo](https://utexo.com)** su protocollo **RGB** (non USDT ERC-20 o di altre chain).
 
 Sul registro RGB il contratto ufficiale Utexo ha ticker/nome `USDTBitcoin` (schema `BFA`, 6 decimali, collateralizzato 1:1 con `USDT0` su Arbitrum One). BEX parte oggi con i nodi **mainnet locali in sola lettura** e adapter `mock`, è commutabile su `rln-testnet` per provare gli atomic swap reali ed è pronto per l'apertura del minting pubblico e del supporto Lightning di **USDT Utexo su Mainnet** (prevista Q1 2027).
@@ -183,7 +189,7 @@ Grazie alle persone e agli agenti che costruiscono BEX ([emoji key](https://allc
   <tbody>
     <tr>
       <td align="center" valign="top" width="14.28%"><a href="https://github.com/bc1edi"><img src="https://github.com/bc1edi.png?size=100" width="60px;" alt="Edi"/><br /><sub><b>Edi (bc1edi)</b></sub></a><br /><span title="Project Owner">👑</span> <span title="Code">💻</span> <span title="Design">🎨</span></td>
-      <td align="center" valign="top" width="14.28%"><a href="https://github.com/bc1edi/BEX#contributors"><img src="https://raw.githubusercontent.com/bc1edi/BEX/main/.github/bitcode-avatar.svg" width="60px;" alt="bitcode coding agent"/><br /><sub><b>bitcode</b></sub><br /><sub>(coding agent)</sub></a><br /><span title="Code">💻</span> <span title="Tests">⚠️</span> <span title="Docs">📖</span> <span title="Maintenance">🚧</span></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/bc1edi/bitcode"><img src="https://raw.githubusercontent.com/bc1edi/BEX/main/.github/bitcode-mark.svg" width="48px;" alt="bitcode logo"/><br /><sub><b>bitcode</b></sub><br /><sub>(coding agent)</sub></a><br /><span title="Code">💻</span> <span title="Tests">⚠️</span> <span title="Docs">📖</span> <span title="Maintenance">🚧</span></td>
     </tr>
   </tbody>
 </table>
@@ -194,4 +200,9 @@ Grazie alle persone e agli agenti che costruiscono BEX ([emoji key](https://allc
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 
 - **Edi (`bc1edi`)** — Project owner, architettura e specifiche di prodotto.
-- **bitcode (coding agent)** — Il coding agent AI (non un account GitHub) che ha realizzato l'implementazione del monorepo (Fasi 1–4), `btc-clients`, core DEX, backend L402/SQLite/WS, Web UI, suite di test e documentazione.
+- **bitcode (coding agent)** — Il coding agent AI che ha realizzato l'implementazione del monorepo (Fasi 1–4), `btc-clients`, core DEX, backend L402/SQLite/WS, Web UI, suite di test e documentazione. Repository ufficiale del coding agent:
+
+<p>
+  <a href="https://github.com/bc1edi/bitcode"><img src="https://raw.githubusercontent.com/bc1edi/BEX/main/.github/bitcode-mark.svg" alt="bitcode logo" width="32" height="40" align="absmiddle" /></a>
+  &nbsp;<a href="https://github.com/bc1edi/bitcode"><strong>https://github.com/bc1edi/bitcode</strong></a>
+</p>
